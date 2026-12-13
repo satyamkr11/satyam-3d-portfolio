@@ -24,3 +24,7 @@ Open the loopback URL that Vite prints. Production output is in `dist/`.
 - [Retail Sales Prediction](https://github.com/satyamkr11/Thiranex_Task_4_Retail_Sales_Prediction): one-day-ahead MAE £11,660.56 versus £12,292.68 for a weekly baseline on 69 held-out dates.
 
 The public release includes the restored cinematic source and current profile content, not personal documents, media, or local development history. Manrope and IBM Plex Mono font license notices are in `public/licenses/`.
+
+## Deployments
+
+Vercel builds production from "main" and creates a preview for pull requests. The production URL above stays the same.
