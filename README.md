@@ -2,6 +2,8 @@
 
 **Systems in Motion** is my cinematic 3D portfolio. The interactive opening uses Three.js and React Three Fiber. The profile is also available as a reading view; the interface supports reduced motion and a lower rendering quality.
 
+[Live portfolio](https://the-satyam-experience.vercel.app/)
+
 ## Run locally
 
 Use Node.js 24 and npm. From this repository:
